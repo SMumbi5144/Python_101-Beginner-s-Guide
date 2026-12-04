@@ -28,6 +28,7 @@ The examples use everyday information such as customer names, ages, cities and m
 Download Python from the official website:
 
 https://www.python.org/downloads/
+
 Follow the installation instructions for your operating system.
 Or download directly from the Microsoft Store for Windows users.
 
@@ -44,7 +45,7 @@ You should see your installed Python version.
 ### 3. Clone This Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/SMumbi5144/Python_101-Beginner-s-Guide.git
 ```
 
 Navigate into the project folder:
@@ -98,12 +99,8 @@ The `screenshots` folder contains visual evidence of the setup and practical exe
 
 Read the accompanying beginner's guide here:
 
-**[Python 101: Your Complete Beginner's Guide from Setup to Running Programs](YOUR_PUBLISHED_ARTICLE_URL)**
+**[Python 101: Your Complete Beginner's Guide from Setup to Running Programs](https://dev.to/smumbi_/python-101-a-complete-beginners-guide-from-setup-to-running-programs-2bc3)**
 
-## Acknowledgements
 
-This project was developed as part of my Python learning journey with LuxDevHQ.
 
----
 
-*Built for learning, practising and growing one Python program at a time.*
